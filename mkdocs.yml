@@ -1,0 +1,10 @@
+site_name: MyauDeviant MkDocs Demo
+site_url: https://zzzrvl.github.io/mkdocs-demo1/
+theme:
+  name: material
+site_author: Semyon Zhuravlev
+copyright: Semyon Zhuravlev, zzZrvl, 2026
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
