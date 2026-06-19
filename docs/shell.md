@@ -7,8 +7,10 @@ Hello World!
 
 ## Русский шрифт by default
 
-!!! note
+???+ GigaChad tip 
 
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla et euismod
     nulla. Curabitur feugiat, tortor non consequat finibus, justo purus auctor
-    massa, nec semper lorem quam in massa.
+    massa, nec semper lorsem quam in massa.
+
+## Brilliant !!

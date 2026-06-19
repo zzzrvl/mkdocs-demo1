@@ -4,6 +4,10 @@ theme:
   name: material
 site_author: Semyon Zhuravlev
 copyright: Semyon Zhuravlev, zzZrvl, 2026
+nav:
+  - Home: index.md
+  - Shell: shell.md
+  - testpage: testpage.md
 markdown_extensions:
   - admonition
   - pymdownx.details
